@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-position-calc"
+version = "1.2.0"
+description = "A simple program to calculate the right amount of shares to buy while limiting risk."
+readme = "README.md"
+keywords = ['stock', 'market', 'price', 'calculation', 'investment', 'tool']
+license = "MIT"
+license-files = [
+    "LICENSE"
+]
+requires-python = ">=3"
+authors = [
+    { name = "Zairon Jacobs", email = "zaironjacobs@gmail.com" },
+]
+classifiers = [
+    'Development Status :: 5 - Production/Stable',
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Natural Language :: English",
+]
+dependencies = []
+
+[dependency-groups]
+test = [
+    "pytest>=9.0.3"
+]
+
+[project.urls]
+homepage = "https://github.com/zaironjacobs/stock-position-calc"
+download = "https://github.com/zaironjacobs/stock-position-calc/archive/v1.2.0.tar.gz"
+
+[project.scripts]
+stock-position-calc = "stock_position_calc.app:main"
+
+[tool.setuptools.packages.find]
+where = [""]
+namespaces = false

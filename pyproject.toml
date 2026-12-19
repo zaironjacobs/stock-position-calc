@@ -7,7 +7,7 @@ name = "stock-position-calc"
 version = "1.2.0"
 description = "A simple program to calculate the right amount of shares to buy while limiting risk."
 readme = "README.md"
-keywords = ['stock', 'market', 'price', 'calculation', 'investment', 'tool']
+keywords = ["stock", "market", "price", "calculation", "calculator", "investment", "tool", "gui", "ui"]
 license = "MIT"
 license-files = [
     "LICENSE"
@@ -34,7 +34,7 @@ dependencies = []
 
 [dependency-groups]
 test = [
-    "pytest>=9.0.3"
+    "pytest>=9.2.0"
 ]
 
 [project.urls]

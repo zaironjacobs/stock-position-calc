@@ -1,1 +1,1 @@
-__version__ = '1.1'
+from stock_position_calc.calculator import Calculator
